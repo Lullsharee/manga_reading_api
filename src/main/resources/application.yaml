@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: manga_reading_api
+  datasource:
+    url: jdbc:mysql://${MYSQL_HOST:localhost}:${MYSQL_PORT:3306}/${MYSQL_DATABASE:manga_reading}
+    username: ${MYSQL_USER:manga_app}
+    password: ${MYSQL_PASSWORD:manga_app_password}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  flyway:
+    enabled: true
