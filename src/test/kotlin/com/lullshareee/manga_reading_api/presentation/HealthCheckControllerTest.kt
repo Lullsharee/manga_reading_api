@@ -12,7 +12,8 @@ class HealthCheckControllerTest(
 ) {
     @Test
     fun `GET api health returns UP`() {
-        mockMvc.get("/api/health")
+        mockMvc
+            .get("/api/health")
             .andExpect {
                 status { isOk() }
                 jsonPath("$.status") { value("UP") }

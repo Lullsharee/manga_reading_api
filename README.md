@@ -47,3 +47,23 @@ docker compose down -v
 ```bash
 ./gradlew test
 ```
+
+## Lint and format
+
+Check Kotlin code style:
+
+```bash
+./gradlew ktlintCheck
+```
+
+Format Kotlin code:
+
+```bash
+./gradlew ktlintFormat
+```
+
+Run all checks, including tests and ktlint:
+
+```bash
+./gradlew check
+```

@@ -16,7 +16,5 @@ enum class HealthStatus {
 @RestController
 class HealthCheckController {
     @GetMapping("/health")
-    fun index(): HealthResponse {
-        return HealthResponse(status = HealthStatus.UP)
-    }
+    fun index(): HealthResponse = HealthResponse(status = HealthStatus.UP)
 }
