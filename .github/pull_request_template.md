@@ -1,33 +1,33 @@
-## Summary
+## 概要
 
-<!-- What does this change do? Keep this focused on one self-contained change. -->
+<!-- 何を変更するPRか、1つの自己完結した変更として簡潔に記載してください。 -->
 
-## Motivation
+## 背景・目的
 
-<!-- Why is this change needed? Include context and decisions not evident from the diff. -->
+<!-- なぜ必要な変更か、差分だけでは分からない背景や判断を記載してください。 -->
 
-## Changes
+## 変更内容
 
 - 
 
-## Verification
+## 確認方法
 
-<!-- List the commands and manual checks used to verify the change. -->
+<!-- 実行したコマンドや手動確認を記載してください。 -->
 
-- [ ] Automated tests pass
-- [ ] Relevant manual checks are complete
+- [ ] 自動テストが成功している
+- [ ] 必要な手動確認が完了している
 
-## Risks and limitations
+## リスク・制約
 
-<!-- Note known risks, trade-offs, follow-up work, or write "None". -->
+<!-- 既知のリスク、トレードオフ、後続作業を記載してください。なければ「なし」と記載してください。 -->
 
-## Review focus
+## レビュー観点
 
-<!-- Point reviewers to the design choices or files that deserve the most attention. -->
+<!-- 特に確認してほしい設計判断やファイルを記載してください。 -->
 
-## Checklist
+## チェックリスト
 
-- [ ] The change is small and addresses one concern
-- [ ] Tests are included or the reason they are unnecessary is documented
-- [ ] Documentation is updated when build, test, or usage instructions change
-- [ ] No unrelated refactoring or formatting changes are included
+- [ ] 変更は小さく、1つの関心事に限定されている
+- [ ] 必要なテストが追加されている、または不要な理由が記載されている
+- [ ] ビルド・テスト・利用方法に変更がある場合はドキュメントを更新している
+- [ ] 無関係なリファクタリングやフォーマット変更を含んでいない
