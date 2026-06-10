@@ -62,6 +62,16 @@ amount of code.
   implementation.
 - Call out good decisions only when doing so explains a reusable principle.
 
+## Pull Requests
+
+- Write pull request titles and descriptions in Japanese unless the user
+  explicitly requests another language.
+- Write review comments and PR conversation comments in Japanese.
+- Keep code identifiers, commands, library names, and other technical terms in
+  their conventional form when translating them would reduce clarity.
+- Follow the repository pull request template and explain the purpose,
+  verification, risks, and review focus.
+
 ## Progression
 
 Use this cycle by default:
